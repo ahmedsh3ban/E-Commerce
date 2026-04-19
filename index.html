@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="discripition" content="Welcome To My E Commerce" />
+    <title>E Commerce</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+        href="https://fonts.googleapis.com/icon?family=Material+Icons"
+        rel="stylesheet"
+    />
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+      <header id="header">
+          <div class="logo">
+              <a href="#home"><span>E</span><strong>commerce</strong></a>
+          </div>
+          <div class="nav">
+              <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="">Sign Up</a></li>
+              </ul>
+          </div>
+          <div class="control-panel">
+              <div class="search">
+              <input
+                  type="search"
+                  id="search"
+                  placeholder="what are you looking for"
+              />
+              <i class="fa-solid fa-magnifying-glass" onclick="serchOpen()"></i>
+              </div>
+              <div class="favorite">
+              <i class="fa-regular fa-heart"></i>
+              </div>
+              <div class="cart" onclick="cart()">
+              <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+          </div>
+      </header>
+
+      <div id="cart">
+          <div class="close" onclick="closeCart()">X</div>
+          <div class="zoom" onclick="zoom()">
+              <i class="fa-solid fa-arrows-to-circle"></i>
+          </div>
+          <div class="title">cart</div>
+      </div>
+      <section class="heroSection" id="home">
+          <div class="container">
+              <p onclick="dropNavOpen()" id = "dropNavOpen"></p>
+              <p onclick="dropNavClose()" id = "dropNavClose"></p>
+              <nav id = "nav">
+                  <ul>
+                    <!-- Women's -->
+                      <li class="private">
+                        <a href="#" class="btnshowDetails"></a>
+                        <!--هنا الرابط المتوجه اليه-->
+                        <div class="showDetails">
+                            <div class="discripition">
+                            Discover the latest women's fashion trends with amazing
+                            discounts😊!
+                            </div>
+                            <div class="content">
+                              <div class="types">
+                                  <div class = "type">
+                                    <a href="#">Dresses 👗</a>
+                                    <div class = "dropdownMenu">
+
+                                      <div class = "byType">
+                                        <a href="#">By Style👗</a>
+                                        <div class="types">
+                                          <h3><a href="">Maxi Dresses</a></h3>
+                                          <h3><a href="">Midi Dresses</a></h3>
+                                          <h3><a href="">Mini Dresses</a></h3>
+                                          <h3><a href="">Bodycon Dresses</a></h3>
+                                          <h3><a href="">A-Line Dresses</a></h3>
+                                        </div>
+                                      </div>
+
+                                      <div class = "byType">
+                                        <a href="#">By Occasion🎀</a>
+                                        <div class="types">
+                                          <h3><a href="">Casual Dresses</a></h3>
+                                          <h3><a href="">Party Dresses</a></h3>
+                                          <h3><a href="">Evening Dresses</a></h3>
+                                          <h3><a href="">Wedding Dresses</a></h3>
+                                          <h3><a href="">Work Dresses</a></h3>
+                                        </div>
+                                      </div>
+                                      
+
+                                      <div class = "byType">
+                                        <a href="#">By Season✨</a>
+                                        <div class="types">
+                                          <h3><a href="">Summer Dresses</a></h3>
+                                          <h3><a href="">Winter Dresses</a></h3>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  _
+                                  <div class = "type">
+                                    <a href="#">Shoes 👠</a>
+                                    <div class = "dropdownMenu">
+                                      <div class = "byType">
+                                        <a href="#">By Style👗</a>
+                                        <div class="types">
+                                          <h3><a href="">Sneakers</a></h3>
+                                          <h3><a href="">Heels</a></h3>
+                                          <h3><a href="">Flats</a></h3>
+                                          <h3><a href="">Boots</a></h3>
+                                          <h3><a href="">Sandals</a></h3>
+                                        </div>
+                                      </div>
+
+                                      <div class = "byType">
+                                        <a href="#">By Occasion🎀</a>
+                                        <div class="types">
+                                          <h3><a href="">Casual Shoes</a></h3>
+                                          <h3><a href="">Formal Shoes</a></h3>
+                                          <h3><a href="">Party Shoes</a></h3>
+                                          <h3><a href="">Wedding Shoes</a></h3>
+                                          <h3><a href="">Sports Shoes</a></h3>
+                                        </div>
+                                      </div>
+
+                                      <div class = "byType">
+                                        <a href="#">By Season✨</a>
+                                        <div class="types">
+                                          <h3><a href="">Summer Shoes</a></h3>
+                                          <h3><a href="">Winter Boots</a></h3>
+                                          <h3><a href="">Spring Collection</a></h3>
+                                          <h3><a href="">Autumn Picks</a></h3>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  _
+                                  <div class = "type">
+                                    <a href="#">Abayas & Hijabs 🧕</a>
+                                    <div class = "dropdownMenu">
+                                      <div class = "byType">
+                                        <a href="#">By Style👗</a>
+                                        <div class="types">
+                                          <h3><a href="">Open Abayas</a></h3>
+                                          <h3><a href="">Closed Abayas</a></h3>
+                                          <h3><a href="">Kimono Abayas</a></h3>
+                                          <h3><a href="">Casual Abayas</a></h3>
+                                          <h3><a href="">Party Abayas</a></h3>
+                                          <h3><a href="">Prayer Abaya</a></h3>
+                                        </div>
+                                      </div>
+                                      
+                                      <div class = "byType">
+                                        <a href="#">By Material</a>
+                                        <div class="types">
+                                          <h3><a href="">Cotton Abayas</a></h3>
+                                          <h3><a href="">Silk & Satin Abayas </a></h3>
+                                          <h3><a href="">Chiffon Abayas</a></h3>
+                                          <h3><a href="">Linen Abayas</a></h3>
+                                        </div>
+                                      </div>
+                                      
+                                      <div class = "byType">
+                                        <a href="#">Hijabs🧕</a>
+                                        <div class="types">
+                                          <h3><a href="">Jersey Hijabs</a></h3>
+                                          <h3><a href="">Chiffon Hijabs</a></h3>
+                                          <h3><a href="">Printed Hijabs</a></h3>
+                                          <h3><a href="">Plain Hijabs</a></h3>
+                                        </div>
+                                      </div>
+                                      <div class = "byType">
+                                        <a href="#">By Occasion🎀</a>
+                                        <div class="types">
+                                          <h3><a href="">Casual Abayas & Hijabs</a></h3>
+                                          <h3><a href="">Formal & Work Abayas </a></h3>
+                                          <h3><a href="">Wedding & Party Abayas</a></h3>
+                                          <h3><a href="">Hajj & Umrah Essentials</a></h3>
+                                        </div>
+                                      </div>
+                                      
+                                    </div>
+                                  </div>
+                                  _
+                                  <div class = "type">
+                                    <a href="#">Bags & Accessories 👜</a>
+                                    <div class = "dropdownMenu">
+                                      <div class = "byType">
+                                        <a href="#">By Style👗</a>
+                                        <div class="types">
+                                          <h3><a href="">Handbags</a></h3>
+                                          <h3><a href="">Shoulder Bags</a></h3>
+                                          <h3><a href="">Backpacks</a></h3>
+                                          <h3><a href="">Clutches</a></h3>
+                                        </div>
+                                      </div>
+                                      <div class = "byType">
+                                        <a href="#">By Occasion🎀</a>
+                                        <div class="types">
+                                          <h3><a href="">Casual Bags</a></h3>
+                                          <h3><a href="">Formal Bags</a></h3>
+                                        </div>
+                                      </div>
+                                      <div class = "byType">
+                                        <a href="#">By Material</a>
+                                        <div class="types">
+                                          <h3><a href="">Leather Bags</a></h3>
+                                          <h3><a href="">Canvas Bags</a></h3>
+                                          <h3><a href="">Synthetic Bags</a></h3>
+                                        </div>
+                                      </div>
+                                      
+                                    </div>
+                                  </div>
+                              </div>
+                              <img src="images/imageprivate.png" alt="" />
+                            </div>
+                        </div>
+                        <p>women's fashion</p>
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </li>
+
+                      <!-- men's -->
+                      <li class="private">
+                      <a href="#" class="btnshowDetails"></a
+                      ><!--هنا الرابط المتوجه اليه-->
+                      <div class="showDetails">
+                          <div class="discripition">
+                          Discover the latest women's fashion trends with amazing
+                          discounts😊!
+                          </div>
+                          <div class="content">
+                            <div class="types">
+                              <div class = "type">
+                                <a href="#">Men's Clothing 👕</a>
+                                <div class = "dropdownMenu">
+
+                                  <div class = "byType">
+                                    <a href="#">By Style👔</a>
+                                    <div class="types">
+                                      <h3><a href="">T-Shirts & Polos</a></h3>
+                                      <h3><a href="">Shirts</a></h3>
+                                      <h3><a href="">Jeans & Trousers</a></h3>
+                                      <h3><a href="">Jackets & Coats</a></h3>
+                                      <h3><a href="">Suits & Blazers</a></h3>
+                                      <h3><a href="">Shorts & Swimwear</a></h3>
+                                      <h3><a href="">Activewear</a></h3>
+                                    </div>
+                                  </div>
+
+                                  <div class = "byType">
+                                    <a href="#">By Occasion🎀</a>
+                                    <div class="types">
+                                      <h3><a href="">Casual Wear</a></h3>
+                                      <h3><a href="">Formal Wear</a></h3>
+                                      <h3><a href="">Work Wear</a></h3>
+                                      <h3><a href="">Party & Evening Wear </a></h3>
+                                    </div>
+                                  </div>
+                                  
+
+                                  <div class = "byType">
+                                    <a href="#">By Style/Trend✨</a>
+                                    <div class="types">
+                                      <h3><a href="">Streetwear</a></h3>
+                                      <h3><a href="">Classic & Timeless</a></h3>
+                                      <h3><a href="">Modern & Slim Fit</a></h3>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              _
+                              <div class = "type">
+                                <a href="#">Men's Shoes 👞</a>
+                                <div class = "dropdownMenu">
+                                  <div class = "byType">
+                                    <a href="#">By Type👞</a>
+                                    <div class="types">
+                                      <h3><a href="">Casual Shoes</a></h3>
+                                      <h3><a href="">Formal Shoes </a></h3>
+                                      <h3><a href="">Sports Shoes </a></h3>
+                                      <h3><a href="">Boots</a></h3>
+                                      <h3><a href="">Sandals & Slippers</a></h3>
+                                    </div>
+                                  </div>
+
+                                  <div class = "byType">
+                                    <a href="#">By Occasion🎀</a>
+                                    <div class="types">
+                                      <h3><a href="">Everyday Wear</a></h3>
+                                      <h3><a href="">Office Wear</a></h3>
+                                      <h3><a href="">Party & Event Shoes</a></h3>
+                                    </div>
+                                  </div>
+
+                                  <div class = "byType">
+                                    <a href="#">By Material✨</a>
+                                    <div class="types">
+                                      <h3><a href="">Leather Shoes </a></h3>
+                                      <h3><a href="">Synthetic Shoes</a></h3>
+                                      <h3><a href="">Canvas Shoes</a></h3>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              _
+                              <div class = "type">
+                                <a href="#">Watches & Accessories ⌚</a>
+                                <div class = "dropdownMenu">
+                                  <div class = "byType">
+                                    <a href="#">By Type⌚</a>
+                                    <div class="types">
+                                      <h3><a href="">Smart Watches</a></h3>
+                                      <h3><a href="">Analog Watches</a></h3>
+                                      <h3><a href="">Digital Watches</a></h3>
+                                      <h3><a href="">Sport Watches</a></h3>
+                                      <h3><a href="">Luxury Watches</a></h3>
+                                    </div>
+                                  </div>
+                                  
+                                  <div class = "byType">
+                                    <a href="#">By Accessories</a>
+                                    <div class="types">
+                                      <h3><a href="">Watch Straps</a></h3>
+                                      <h3><a href="">Watch Cases & Organizers </a></h3>
+                                      <h3><a href="">Watch Winders</a></h3>
+                                    </div>
+                                  </div>
+                                  
+                                </div>
+                              </div>
+                              _
+                              <div class = "type">
+                                <a href="#">Bags & Wallets 🎒</a>
+                                <div class = "dropdownMenu">
+                                  <div class = "byType">
+                                    <a href="#">For Bags</a>
+                                    <div class="types">
+                                      <h3><a href="">Handbags</a></h3>
+                                      <h3><a href="">Backpacks</a></h3>
+                                      <h3><a href="">Shoulder Bags</a></h3>
+                                      <h3><a href="">Messenger Bags</a></h3>
+                                      <h3><a href="">Tote Bags</a></h3>
+                                      <h3><a href="">Crossbody Bags</a></h3>
+                                    </div>
+                                  </div>
+                                  <div class = "byType">
+                                    <a href="#">For Wallets</a>
+                                    <div class="types">
+                                      <h3><a href="">Bi-fold Wallets</a></h3>
+                                      <h3><a href="">Tri-fold Wallets</a></h3>
+                                      <h3><a href="">Card Holders</a></h3>
+                                      <h3><a href="">Clutch Wallets</a></h3>
+                                      <h3><a href="">Money Belts</a></h3>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                          </div>
+                            <img src="images/imageprivate.png" alt="" />
+                          </div>
+                      </div>
+                      <p>men's fashion</p>
+                      <i class="fa-solid fa-arrow-right"></i>
+                      </li>
+                      <li><a href="">electronics</a></li>
+                      <li><a href="">home & lifestyle</a></li>
+                      <li><a href="">medicine</a></li>
+                      <li><a href="">sports & outdoor</a></li>
+                      <li><a href="">baby,s & toys</a></li>
+                      <li><a href="">groceries & pets</a></li>
+                      <li><a href="">health & beauty</a></li>
+                  </ul>
+              </nav>
+              
+              <div class="image">
+              <a href="#Proudcts"
+                  ><!--Shop now-->
+                  <p>shop now</p>
+                  <i class="fa-regular fa-circle-right"></i>
+              </a>
+              <img src="images/heroSection.png" alt="" />
+              </div>
+          </div>
+      </section>
+
+      <section class="flashSales">
+          <div class="container">
+              <div class="SectionTitle">
+              <div class="icon"></div>
+              <h6>today's</h6>
+              </div>
+              <div class="info">
+                <div class="discripition">
+                    <h1>flash sales</h1>
+                </div>
+                <div class="timeing">
+                    <div class="time">
+                    <p>Days</p>
+                    <span>03</span>
+                    </div>
+                    <div class="semicolon">:</div>
+                    <div class="time">
+                    <p>hours</p>
+                    <span>23</span>
+                    </div>
+                    <div class="semicolon">:</div>
+                    <div class="time">
+                    <p>minutes</p>
+                    <span>19</span>
+                    </div>
+                    <div class="semicolon">:</div>
+                    <div class="time">
+                    <p>seconds</p>
+                    <span>56</span>
+                    </div>
+                </div>
+                <div class="arrow">
+                    <i class="fa-solid fa-arrow-right" onclick="moveToRight()"></i>
+                    <i
+                    class="fa-solid fa-arrow-left"
+                    onclick="moveToLeft()"
+                    id="moveLeft"
+                    ></i>
+                </div>
+              </div>
+              <div class="products">
+                <div class="box" id="box">
+                    <div class="addition">
+                    <div class="offer">-40%</div>
+                    <div class="view">
+                        <a href=""><i class="fa-regular fa-heart"></i></a>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </div>
+                    <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                    </div>
+                    <img src="images/flashSales1.jpg" loading="lazy" alt="product" id = "productImg" />
+                    <div class="info">
+                      <h5 class="title" id = "productTitle">Professional Gaming Controller</h5>
+                      <span class="price" id = "productPrice">
+                          300EG
+                          <del>350EG</del>
+                      </span>
+                      <div class="stars">
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                          (88)
+                      </div>
+                    </div>
+                </div>
+                <div class="box" id="box">
+                    <div class="addition">
+                    <div class="offer">-40%</div>
+                    <div class="view">
+                        <a href=""><i class="fa-regular fa-heart"></i></a>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </div>
+                    <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                    </div>
+                    <img src="images/flashSales2.jpg" loading="lazy" alt="" />
+                    <div class="info">
+                    <h5 class="title">Professional Gaming Controller</h5>
+                    <span class="price">
+                        300EG
+                        <del>350EG</del>
+                    </span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        (88)
+                    </div>
+                    </div>
+                </div>
+                <div class="box" id="box">
+                    <div class="addition">
+                    <div class="offer">-40%</div>
+                    <div class="view">
+                        <a href=""><i class="fa-regular fa-heart"></i></a>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </div>
+                    <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                    </div>
+                    <img src="images/flashSales3.jpg" loading="lazy" alt="" />
+                    <div class="info">
+                    <h5 class="title">Ultra HD Smart TV</h5>
+                    <span class="price">
+                        300EG
+                        <del>350EG</del>
+                    </span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        (88)
+                    </div>
+                    </div>
+                </div>
+                <div class="box" id="box">
+                    <div class="addition">
+                    <div class="offer">-40%</div>
+                    <div class="view">
+                        <a href=""><i class="fa-regular fa-heart"></i></a>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </div>
+                    <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                    </div>
+                    <img src="images/flashSales4.png" loading="lazy" alt="" />
+                    <div class="info">
+                    <h5 class="title">RGB Gaming Keyboard – Elevate Your Gameplay</h5>
+                    <span class="price">
+                        300EG
+                        <del>350EG</del>
+                    </span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        (88)
+                    </div>
+                    </div>
+                </div>
+                <div class="box" id="box">
+                    <div class="addition">
+                    <div class="offer">-40%</div>
+                    <div class="view">
+                        <a href=""><i class="fa-regular fa-heart"></i></a>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </div>
+                    <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                    </div>
+                    <img src="images/flashSales5.png" loading="lazy" alt="" />
+                    <div class="info">
+                    <h5 class="title">
+                        Precision Gaming Mouse – Dominate Every Click
+                    </h5>
+                    <span class="price">
+                        300EG
+                        <del>350EG</del>
+                    </span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        (88)
+                    </div>
+                    </div>
+                </div>
+              </div>
+              <div class="btnViewAllProducts">
+              <a href="#Proudcts">view all products</a>
+              </div>
+          </div>
+      </section>
+
+      <div class="categories">
+        <div class="container">
+          <div class="SectionTitle">
+            <div class="icon"></div>
+            <h6>categories</h6>
+          </div>
+          <div class="info">
+            <div class="discripition">
+              <h1>Browse by category</h1>
+            </div>
+          </div>
+          <div class="products">
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <h3>phones</h3>
+            </div>
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="bi bi-smartwatch"></i>
+              <h3>smart watch</h3>
+            </div>
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="bi bi-pc-display"></i>
+              <h3>computers</h3>
+            </div>
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="bi bi-camera"></i>
+              <h3>camera</h3>
+            </div>
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="fa-solid fa-headphones"></i>
+              <h3>headphones</h3>
+            </div>
+            <div class="box" id="box">
+              <a href="" class="toCategory"></a>
+              <i class="fa-solid fa-gamepad"></i>
+              <h3>gaming</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="bestSelling">
+        <div class="container">
+          <div class="SectionTitle">
+            <div class="icon"></div>
+            <h6>this month</h6>
+          </div>
+          <div class="info">
+            <div class="discripition">
+              <h1>best selling products</h1>
+            </div>
+            <div class="viewAll">
+              <a href="#products">view all</a>
+            </div>
+          </div>
+          <div class="products">
+            <div class="box" id="box">
+              <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="" class="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/bestSelling1.png" loading="lazy" alt="product" />
+              <div class="info">
+                <h5 class="title">
+                  Stylish Plaid Hoodie – Perfect for Any Season
+                </h5>
+                <span class="price">
+                  300EG
+                  <del>350EG</del>
+                </span>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  (88)
+                </div>
+              </div>
+            </div>
+            <div class="box" id="box">
+              <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="" class="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/bestSelling2.png" loading="lazy" alt="" />
+              <div class="info">
+                <h5 class="title">
+                  Minimalist Backpack – Style Meets Functionality
+                </h5>
+                <span class="price">
+                  300EG
+                  <del>350EG</del>
+                </span>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  (88)
+                </div>
+              </div>
+            </div>
+            <div class="box" id="box">
+              <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="" class="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/bestSelling3.png" loading="lazy" alt="" />
+              <div class="info">
+                <h5 class="title">Ultimate Gaming PC – Power & Performance</h5>
+                <span class="price">
+                  300EG
+                  <del>350EG</del>
+                </span>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  (88)
+                </div>
+              </div>
+            </div>
+            <div class="box" id="box">
+              <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="" class="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/bestSelling4.png" loading="lazy" alt="" />
+              <div class="info">
+                <h5 class="title">iphone 16 pro</h5>
+                <span class="price">
+                  300EG
+                  <del>350EG</del>
+                </span>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  (88)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categoryImage">
+          <div class="container">
+              <div class="content">
+                  <h6>category</h6>
+                  <h2>enhance your music exprience</h2>
+                  <a href="">buy now</a>
+              </div>
+              <div class="image">
+                  <img src="images/HeadphoneBase.png" alt="" class = "HeadphoneBase">
+                  <img src="images/headphonImage.png" alt="" class = "Headphone">
+              </div>
+          </div>
+      </section>
+
+      <section class="ourProducts" id = "Proudcts">
+        <div class="container">
+          <div class="SectionTitle">
+            <div class="icon"></div>
+            <h6>our products</h6>
+            </div>
+            <div class="info">
+              <div class="discripition">
+                  <h1>explore our products</h1>
+              </div>
+            </div>
+          <div class="products" id = "products">
+            <div class="box" id="box">
+                <div class="addition">
+                  <div class="offer">-40%</div>
+                  <div class="view">
+                      <a href=""><i class="fa-regular fa-heart"></i></a>
+                      <a href=""><i class="fa-solid fa-eye"></i></a>
+                  </div>
+                  <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product1.png" loading="lazy" alt="product" id = "productImg" />
+                <div class="info">
+                  <h5 class="title" id = "productTitle">Off-Road Electric Toy Car - Red & Black</h5>
+                  <span class="price" id = "productPrice">
+                      600EG
+                      <del>750EG</del>
+                  </span>
+                  <div class="stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      (88)
+                  </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product2.png" loading="lazy" alt="" />
+                <div class="info">
+                <h5 class="title">Football Shoes - Red</h5>
+                <span class="price">
+                    400EG
+                    <del>500EG</del>
+                </span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    (88)
+                </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product3.png" loading="lazy" alt="" />
+                <div class="info">
+                <h5 class="title">Sleek High-Performance Laptop</h5>
+                <span class="price">
+                    300EG
+                    <del>350EG</del>
+                </span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    (88)
+                </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product4.png" loading="lazy" alt="" />
+                <div class="info">
+                <h5 class="title">Professional High-Resolution Camera</h5>
+                <span class="price">
+                    300EG
+                    <del>350EG</del>
+                </span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    (88)
+                </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product5.png" loading="lazy" alt="" />
+                <div class="info">
+                  <h5 class="title">
+                    Stylish Brown Leather Bag                </h5>
+                  <span class="price">
+                      300EG
+                      <del>350EG</del>
+                  </span>
+                  <div class="stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      (88)
+                  </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+              <div class="addition">
+              <div class="offer">-40%</div>
+              <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+              </div>
+              <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/product6.png" loading="lazy" alt="" />
+              <div class="info">
+              <h5 class="title">Digital Finger Counter - Multi Colors</h5>
+              <span class="price">
+                  300EG
+                  <del>350EG</del>
+              </span>
+              <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  (88)
+              </div>
+              </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product7.png" loading="lazy" alt="" />
+                <div class="info">
+                <h5 class="title">Stylish Ankle Socks - Set of 5</h5>
+                <span class="price">
+                    50EG
+                    <del>70EG</del>
+                </span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    (88)
+                </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/bestSelling4.png" loading="lazy" alt="" />
+                <div class="info">
+                  <h5 class="title">
+                    Iphone 16 pro               </h5>
+                  <span class="price">
+                      30,000EG
+                      <del>40,000EG</del>
+                  </span>
+                  <div class="stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      (88)
+                  </div>
+                </div>
+            </div>
+            <div class="box" id="box">
+              <div class="addition">
+              <div class="offer">-40%</div>
+              <div class="view">
+                  <a href=""><i class="fa-regular fa-heart"></i></a>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+              </div>
+              <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+              </div>
+              <img src="images/product8.png" loading="lazy" alt="" />
+              <div class="info">
+                <h5 class="title">Luxury Stainless Steel Watch</h5>
+                <span class="price">
+                    3,000EG
+                    <del>3,500EG</del>
+                </span>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    (88)
+                </div>
+              </div>
+            </div>
+            <div class="box" id="box">
+                <div class="addition">
+                <div class="offer">-40%</div>
+                <div class="view">
+                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                </div>
+                <a href="#" class="addToCart" id="addToCart">Add to cart 🛒</a>
+                </div>
+                <img src="images/product9.png" loading="lazy" alt="" />
+                <div class="info">
+                  <h5 class="title">Adidas Brazuca Soccer Ball</h5>
+                  <span class="price">
+                      300EG
+                      <del>350EG</del>
+                  </span>
+                  <div class="stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      (88)
+                  </div>
+                </div>
+            </div>
+          </div>
+          <div class="btnViewAllProducts">
+            <a href="#Proudcts" onclick = "viewAllProduts()">view all products</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="newArrival">
+        <div class="container">
+          <div class="SectionTitle">
+            <div class="icon"></div>
+            <h6>featured</h6>
+          </div>
+            <div class="info">
+              <div class="discripition">
+                  <h1>new arrival</h1>
+              </div>
+            </div>
+            <div class="gallery">
+              <div class="playstation">
+                <p class="showImageDetails"></p>
+                <div class="details">
+                  <h3>playstation 5</h3>
+                  <p>black and white version of hte ps5<br>coming out on sole</p>
+                  <a href="">shop now</a>
+                </div>
+                <img src="images/playstation.jpg" alt="">
+              </div>
+
+              <div class="womenCollection">
+                <p class="showImageDetails"></p>
+                <div class="details">
+                  <h3>women,s collection</h3>
+                  <p>Elegant styles for every woman<br>discover the perfect blend of fashion and comfort</p>
+                  <a href="">shop now</a>
+                </div>
+                <img src="images/women fashon.png" alt="">
+              </div>
+
+              <div class="speakers">
+                <p class="showImageDetails"></p>
+                <div class="details">
+                  <h3>speakers</h3>
+                  <p>Crystal-clear sound<br>elevate your audio experience</p>
+                  <a href="">shop now</a>
+                </div>
+                <img src="images/speakers.png" alt="">
+              </div>
+
+              <div class="perfume">
+                <p class="showImageDetails"></p>
+                <div class="details">
+                  <h3>perfume</h3>
+                  <p>Elegant scents that <br>leave a lasting impression</p>
+                  <a href="">shop now</a>
+                </div>
+                <img src="images/perfume.png" alt="">
+              </div>
+            </div>
+        </div>
+      </section>
+
+      <section class="about" id = "about">
+        <div class="container">
+
+          <div class="box">
+            <img src="images/delivery.png" alt="delivery" loading="lazy">
+            <h3>free and fast delivery</h3>
+            <p>free delivery for all order over 3,000EG</p>
+          </div>
+
+          <div class="box">
+            <img src="images/customer services.png" alt="delivery" loading="lazy">
+            <h3>24/7 customer services</h3>
+            <p>friendly 24/7 customer support</p>
+          </div>
+          
+          <div class="box">
+            <img src="images/secuority.png" alt="delivery" loading="lazy">
+            <h3>money back guarantee</h3>
+            <p>We refund your money within 30 days</p>
+          </div>
+
+        </div>
+      </section>
+
+      <footer id="contact">
+        <div class="container">
+          <div class="box">
+            <h4>exclusive</h4>
+            <h6>subscribe</h6>
+            <p>get 10% off your first order</p>
+            <form method="post">
+              <input type="email" placeholder="enter your email" required name = "email">
+              <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+          </div>
+          <div class="box">
+            <h4>support</h4>
+            <h6><a href="">egypt, Beni Suef</a></h6>
+            <h6><a href="">e-commerce@gmaol.com </a></h6>
+            <h6><a href="">+0123456789</a></h6>
+          </div>
+
+          <div class="box">
+            <h4>account</h4>
+            <h6><a href="">my account</a></h6>
+            <h6><a href="">login / register</a></h6>
+            <h6><a href="">cart</a></h6>
+            <h6><a href="">wishlist</a></h6>
+            <h6><a href="">shop</a></h6>
+          </div>
+          <div class="box">
+            <h4>quick link</h4>
+            <h6><a href="">Return Policy</a></h6>
+            <h6><a href="">Shipping Info </a></h6>
+            <h6><a href="">Terms & Conditions</a></h6>
+            <h6><a href="">Privacy Policy</a></h6>
+          </div>
+        </div>
+        <p class="copyRight">@2025 E Commerce. All rights reserved</p>
+      </footer>
+      <script src="js/script.js"></script>
+  </body>
+</html>
